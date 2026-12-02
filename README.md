@@ -2,7 +2,7 @@
 
 A microcontroller-based AC voltage protector that disconnects its output when the monitored voltage leaves a calibrated safe range, then reconnects only after the voltage has remained stable for a selected delay.
 
-The project contains two firmware components in the development workspace:
+The project includes two firmware components:
 
 - **Voltage protection controller** — samples the scaled input through an ADC, controls the output relay/driver, reports its state through LEDs, calibrates its voltage thresholds at startup, and stores the reconnection-delay selection in EEPROM.
 - **Arduino configuration pulse sender** — a small utility that sends the pulse sequence used to select one of the controller's delay scenarios. It can also send a long pulse from a push button.
@@ -98,7 +98,7 @@ The firmware limits the pulse count to scenarios 1–3. Its listener starts coun
 
 ## Arduino pulse sender
 
-The Arduino sketch is located in the development workspace at:
+The Arduino sketch is located at:
 
 `voltage-protector-controller-arduino/voltage-protector-controller/voltage-protector-controller.ino`
 
@@ -118,13 +118,13 @@ The pulse sender and controller require a compatible signal interface. Do not co
 
 ### Controller firmware
 
-The controller source in the development workspace is:
+The controller source is located at:
 
 `voltage-protector-auto-calibration/voltage-protector-auto-calibration.C`
 
 The file is written for a specific MCU toolchain: it includes `SYSCFG.h` and uses device registers, EEPROM routines, and compiler-specific delay macros. Open it with the toolchain and device support package matching the actual controller MCU, select the correct target and clock configuration, then build and program the generated firmware. The source defines a 32 MHz clock (`_XTAL_FREQ`). Confirm that this matches the oscillator and configuration bits on the board before programming.
 
-The workspace also contains generated build/debug outputs for the controller. These outputs are toolchain-specific and should be regenerated from the C source when changing the target or firmware.
+The repository also contains generated build/debug outputs for the controller. These outputs are toolchain-specific and should be regenerated from the C source when changing the target or firmware.
 
 ### Arduino pulse sender
 

@@ -1,0 +1,330 @@
+[p PRO_MODE GLOBOPT AUTOSTATIC RSC14 PICREGULAR PICMID SPACEOPT ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip FT61F02X ]
+[d frameptr 6 ]
+"334 D:\sina\Mr_Fateh\FMD\Voltage protector\voltage protector v4\voltage-protector-auto-calibration\voltage-protector-auto-calibration.C
+[e E1598 . `uc
+ST_FAULT_HIGH 0
+ST_FAULT_LOW 1
+ST_COUNTDOWN 2
+ST_ON 3
+]
+"62 C:\Program Files (x86)\CCompiler\Compiler\data\sources\common\float.c
+[v ___ftpack __ftpack `(f  1 e 3 0 ]
+"86 C:\Program Files (x86)\CCompiler\Compiler\data\sources\common\ftadd.c
+[v ___ftadd __ftadd `(f  1 e 3 0 ]
+"6 C:\Program Files (x86)\CCompiler\Compiler\data\sources\common\lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+"15 C:\Program Files (x86)\CCompiler\Compiler\data\sources\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"28 D:\sina\Mr_Fateh\FMD\Voltage protector\voltage protector v4\voltage-protector-auto-calibration\voltage-protector-auto-calibration.C
+[v _red_on red_on `(v  1 s 1 red_on ]
+"29
+[v _red_off red_off `(v  1 s 1 red_off ]
+"31
+[v _yellow_on yellow_on `(v  1 s 1 yellow_on ]
+"32
+[v _yellow_off yellow_off `(v  1 s 1 yellow_off ]
+"34
+[v _green_on green_on `(v  1 s 1 green_on ]
+"35
+[v _green_off green_off `(v  1 s 1 green_off ]
+"37
+[v _OUT_PUT_on OUT_PUT_on `(v  1 s 1 OUT_PUT_on ]
+"38
+[v _OUT_PUT_off OUT_PUT_off `(v  1 s 1 OUT_PUT_off ]
+"40
+[v _all_off all_off `(v  1 s 1 all_off ]
+"41
+[v _all_LED_on all_LED_on `(v  1 s 1 all_LED_on ]
+"42
+[v _all_LED_off all_LED_off `(v  1 s 1 all_LED_off ]
+"45
+[v _adc_init_an1_int3v adc_init_an1_int3v `(v  1 s 1 adc_init_an1_int3v ]
+"55
+[v _adc_read_10bit adc_read_10bit `(ui  1 s 2 adc_read_10bit ]
+"63
+[v _build_adc_thresholds build_adc_thresholds `(v  1 s 1 build_adc_thresholds ]
+"81
+[v _calibration_error calibration_error `(v  1 s 1 calibration_error ]
+"97
+[v _calibration_Success calibration_Success `(v  1 s 1 calibration_Success ]
+"107
+[v _boot_animation boot_animation `(v  1 e 1 0 ]
+"122
+[v _auto_calibration auto_calibration `(v  1 s 1 auto_calibration ]
+"154
+[v _load_calibration load_calibration `(v  1 s 1 load_calibration ]
+"177
+[v _init_hw init_hw `(v  1 s 1 init_hw ]
+"191
+[v _eeprom_write eeprom_write `(v  1 e 1 0 ]
+"204
+[v _eeprom_read eeprom_read `(uc  1 e 1 0 ]
+"211
+[v _eeprom_save_scenario eeprom_save_scenario `(v  1 s 1 eeprom_save_scenario ]
+"220
+[v _eeprom_load_scenario eeprom_load_scenario `(uc  1 s 1 eeprom_load_scenario ]
+"242
+[v _listen_for_scenario listen_for_scenario `(uc  1 s 1 listen_for_scenario ]
+"286
+[v _check_config_mode check_config_mode `(v  1 s 1 check_config_mode ]
+"318
+[v _main main `(v  1 e 1 0 ]
+"89 C:\Program Files (x86)\CCompiler\Compiler\data\include\FT61F02X.h
+[v _PA0 PA0 `VEb  1 e 0 @40 ]
+"95
+[v _PA6 PA6 `VEb  1 e 0 @46 ]
+"139
+[v _PC1 PC1 `VEb  1 e 0 @57 ]
+"140
+[v _PC2 PC2 `VEb  1 e 0 @58 ]
+"141
+[v _PC3 PC3 `VEb  1 e 0 @59 ]
+"193
+[v _GIE GIE `VEb  1 e 0 @95 ]
+"218
+[v _EEIF EEIF `VEb  1 e 0 @103 ]
+"449
+[v _CMCON0 CMCON0 `VEuc  1 e 1 @25 ]
+"534
+[v _ADRESH ADRESH `VEuc  1 e 1 @30 ]
+"538
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @31 ]
+"603
+[v _TRISA TRISA `VEuc  1 e 1 @133 ]
+"633
+[v _TRISC TRISC `VEuc  1 e 1 @135 ]
+"778
+[v _OSCCON OSCCON `VEuc  1 e 1 @143 ]
+"834
+[v _ANSEL ANSEL `VEuc  1 e 1 @145 ]
+"993
+[v _EEDAT EEDAT `VEuc  1 e 1 @154 ]
+"998
+[v _EEADR EEADR `VEuc  1 e 1 @155 ]
+"1005
+[v _RD RD `VEb  1 e 0 @1248 ]
+"1006
+[v _WREN1 WREN1 `VEb  1 e 0 @1250 ]
+"1008
+[v _WREN2 WREN2 `VEb  1 e 0 @1252 ]
+"1009
+[v _WREN3 WREN3 `VEb  1 e 0 @1253 ]
+"1026
+[v _WR WR `VEb  1 e 0 @1256 ]
+"1036
+[v _ADRESL ADRESL `VEuc  1 e 1 @158 ]
+"1040
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @159 ]
+"5 D:\sina\Mr_Fateh\FMD\Voltage protector\voltage protector v4\voltage-protector-auto-calibration\voltage-protector-auto-calibration.C
+[v _ADC_HIGH_OUT ADC_HIGH_OUT `ui  1 e 2 0 ]
+"6
+[v _ADC_HIGH_IN ADC_HIGH_IN `ui  1 e 2 0 ]
+"7
+[v _ADC_LOW_OUT ADC_LOW_OUT `ui  1 e 2 0 ]
+"8
+[v _ADC_LOW_IN ADC_LOW_IN `ui  1 e 2 0 ]
+"238
+[v _selected_scenario selected_scenario `uc  1 e 1 0 ]
+"239
+[v _delay_seconds delay_seconds `ui  1 e 2 0 ]
+"318
+[v _main main `(v  1 e 1 0 ]
+{
+"369
+[v main@sec sec `ui  1 a 2 28 ]
+"338
+[v main@adc adc `ui  1 a 2 31 ]
+"334
+[v main@st st `E1598  1 a 1 30 ]
+"416
+} 0
+"154
+[v _load_calibration load_calibration `(v  1 s 1 load_calibration ]
+{
+"156
+[v load_calibration@adc220 adc220 `ui  1 a 2 23 ]
+"174
+} 0
+"122
+[v _auto_calibration auto_calibration `(v  1 s 1 auto_calibration ]
+{
+"129
+[v auto_calibration@i i `uc  1 a 1 18 ]
+"124
+[v auto_calibration@sum sum `ul  1 a 4 14 ]
+"125
+[v auto_calibration@adc220 adc220 `ui  1 a 2 19 ]
+"151
+} 0
+"81
+[v _calibration_error calibration_error `(v  1 s 1 calibration_error ]
+{
+"95
+} 0
+"97
+[v _calibration_Success calibration_Success `(v  1 s 1 calibration_Success ]
+{
+"99
+[v calibration_Success@i i `uc  1 a 1 3 ]
+"105
+} 0
+"63
+[v _build_adc_thresholds build_adc_thresholds `(v  1 s 1 build_adc_thresholds ]
+{
+"65
+[v build_adc_thresholds@temp temp `ul  1 a 4 6 ]
+"63
+[v build_adc_thresholds@adc220 adc220 `ui  1 p 2 0 ]
+"78
+} 0
+"15 C:\Program Files (x86)\CCompiler\Compiler\data\sources\common\Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+{
+"17
+[v ___lmul@product product `ul  1 a 4 8 ]
+"15
+[v ___lmul@multiplier multiplier `ul  1 p 4 0 ]
+[v ___lmul@multiplicand multiplicand `ul  1 p 4 4 ]
+"129
+} 0
+"6 C:\Program Files (x86)\CCompiler\Compiler\data\sources\common\lldiv.c
+[v ___lldiv __lldiv `(ul  1 e 4 0 ]
+{
+"11
+[v ___lldiv@quotient quotient `ul  1 a 4 8 ]
+"12
+[v ___lldiv@counter counter `uc  1 a 1 12 ]
+"6
+[v ___lldiv@divisor divisor `ul  1 p 4 0 ]
+[v ___lldiv@dividend dividend `ul  1 p 4 4 ]
+"31
+} 0
+"55 D:\sina\Mr_Fateh\FMD\Voltage protector\voltage protector v4\voltage-protector-auto-calibration\voltage-protector-auto-calibration.C
+[v _adc_read_10bit adc_read_10bit `(ui  1 s 2 adc_read_10bit ]
+{
+"60
+} 0
+"177
+[v _init_hw init_hw `(v  1 s 1 init_hw ]
+{
+"188
+} 0
+"220
+[v _eeprom_load_scenario eeprom_load_scenario `(uc  1 s 1 eeprom_load_scenario ]
+{
+"223
+[v eeprom_load_scenario@scen scen `uc  1 a 1 3 ]
+"224
+[v eeprom_load_scenario@csum csum `uc  1 a 1 2 ]
+"222
+[v eeprom_load_scenario@magic magic `uc  1 a 1 1 ]
+"231
+} 0
+"204
+[v _eeprom_read eeprom_read `(uc  1 e 1 0 ]
+{
+[v eeprom_read@addr addr `uc  1 a 1 wreg ]
+[v eeprom_read@addr addr `uc  1 a 1 wreg ]
+"206
+[v eeprom_read@addr addr `uc  1 a 1 0 ]
+"209
+} 0
+"286
+[v _check_config_mode check_config_mode `(v  1 s 1 check_config_mode ]
+{
+"290
+[v check_config_mode@i i `uc  1 a 1 11 ]
+"305
+} 0
+"242
+[v _listen_for_scenario listen_for_scenario `(uc  1 s 1 listen_for_scenario ]
+{
+"251
+[v listen_for_scenario@high_time high_time `ui  1 a 2 5 ]
+"245
+[v listen_for_scenario@timeout timeout `ui  1 a 2 3 ]
+"244
+[v listen_for_scenario@pulse_count pulse_count `uc  1 a 1 7 ]
+"284
+} 0
+"211
+[v _eeprom_save_scenario eeprom_save_scenario `(v  1 s 1 eeprom_save_scenario ]
+{
+[v eeprom_save_scenario@scen scen `uc  1 a 1 wreg ]
+"213
+[v eeprom_save_scenario@checksum checksum `uc  1 a 1 2 ]
+"211
+[v eeprom_save_scenario@scen scen `uc  1 a 1 wreg ]
+"213
+[v eeprom_save_scenario@scen scen `uc  1 a 1 3 ]
+"218
+} 0
+"191
+[v _eeprom_write eeprom_write `(v  1 e 1 0 ]
+{
+[v eeprom_write@addr addr `uc  1 a 1 wreg ]
+[v eeprom_write@addr addr `uc  1 a 1 wreg ]
+[v eeprom_write@data data `uc  1 p 1 0 ]
+"193
+[v eeprom_write@addr addr `uc  1 a 1 1 ]
+"202
+} 0
+"107
+[v _boot_animation boot_animation `(v  1 e 1 0 ]
+{
+"112
+[v boot_animation@i i `uc  1 a 1 3 ]
+"120
+} 0
+"40
+[v _all_off all_off `(v  1 s 1 all_off ]
+{
+} 0
+"38
+[v _OUT_PUT_off OUT_PUT_off `(v  1 s 1 OUT_PUT_off ]
+{
+} 0
+"41
+[v _all_LED_on all_LED_on `(v  1 s 1 all_LED_on ]
+{
+} 0
+"31
+[v _yellow_on yellow_on `(v  1 s 1 yellow_on ]
+{
+} 0
+"28
+[v _red_on red_on `(v  1 s 1 red_on ]
+{
+} 0
+"34
+[v _green_on green_on `(v  1 s 1 green_on ]
+{
+} 0
+"42
+[v _all_LED_off all_LED_off `(v  1 s 1 all_LED_off ]
+{
+} 0
+"32
+[v _yellow_off yellow_off `(v  1 s 1 yellow_off ]
+{
+} 0
+"29
+[v _red_off red_off `(v  1 s 1 red_off ]
+{
+} 0
+"35
+[v _green_off green_off `(v  1 s 1 green_off ]
+{
+} 0
+"45
+[v _adc_init_an1_int3v adc_init_an1_int3v `(v  1 s 1 adc_init_an1_int3v ]
+{
+"53
+} 0
+"37
+[v _OUT_PUT_on OUT_PUT_on `(v  1 s 1 OUT_PUT_on ]
+{
+} 0
